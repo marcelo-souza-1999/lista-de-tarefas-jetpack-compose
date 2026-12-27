@@ -1,5 +1,5 @@
 {
   "devDependencies": {
-    "danger": "^11.3.0"
+    "danger": "^14.0.0"
   }
 }
